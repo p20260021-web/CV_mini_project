@@ -1,7 +1,6 @@
 # Zero-Shot Hazard Segmentation and Terrain Assessment for Autonomous UAV Safe Landing Using FastSAM
 
-**Course:** BITS F459 – Computer Vision (Term II)  
-**Team:** Team NN  
+**Course:** BITS F459 – Computer Vision (Term II)   
 **Author:** Prabhat Gupta (`p20260021@dubai.bits-pilani.ac.in`)  
 **Supervisor:** Dr. Elakkiya Rajasekar  
 **Department:** Department of Computer Science, BITS Pilani, Dubai Campus  
