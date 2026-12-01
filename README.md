@@ -7,6 +7,9 @@
 
 ---
 
+## Code & Dataset Repository
+- **GitHub Repository:** https://github.com/p20260021-web/CV_mini_project/tree/main
+
 ## About the Project
 Autonomous Unmanned Aerial Vehicles (UAVs) executing emergency recoveries or precision landings in unstructured environments must identify obstacle-free Touchdown Safe Landing Zones (SLZs) in real time using downward-facing monocular cameras. While supervised semantic segmentation models degrade sharply under domain shift across unfamiliar rural or urban landscapes, heavy Vision Transformer foundation models incur prohibitive latency and struggle with aerial scale variations and cast shadows.
 
